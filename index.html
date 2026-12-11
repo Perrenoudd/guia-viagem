@@ -5,18 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guia de Viagem</title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header class="topo">
     <div class="marca">🧭 <strong>Guia de Viagem</strong></div>
     <input id="busca" type="search" placeholder="Buscar neste país…" aria-label="Buscar">
-    <button id="btn-roteiro" class="btn-roteiro">🗒️ Meu roteiro <span id="cont-roteiro">0</span></button>
+    <div class="topo-acoes">
+      <a href="#faq" class="link-faq">❓ Dúvidas</a>
+      <button id="btn-roteiro" class="btn-roteiro">🗒️ Meu roteiro <span id="cont-roteiro">0</span></button>
+    </div>
   </header>
+
+  <section class="capa" id="capa" aria-label="País selecionado"></section>
 
   <nav class="paises" id="paises" aria-label="Países"></nav>
 
-  <section class="capa" id="capa" aria-label="País selecionado"></section>
+  <section class="intro" aria-labelledby="intro-titulo">
+    <h2 id="intro-titulo">Bem-Vindo</h2>
+    <p>Tem tempo livre para viajar, mas não quer montar um roteiro do zero? O Guia de Viagem existe para ajudar você a construir o seu sem perder tempo. Em vez de pesquisar em dezenas de páginas, você encontra reunidos, país por país, pontos turísticos, comidas, paisagens, experiências, lojas, hospedagem, rotas e transporte.</p>
+    <p>Escolha um país, explore as categorias e clique em <strong>+ Roteiro</strong> no que despertar sua vontade de conhecer, inclusive naqueles lugares que você nem sabia que existiam. Sua lista fica pronta em <strong>Meu roteiro</strong>, para copiar e levar com você. Antes de embarcar, confirme preços e horários.</p>
+  </section>
 
   <main class="layout">
     <section class="painel">
@@ -30,6 +41,13 @@
       <div class="legenda"><span class="dot dot-novo"></span> a visitar <span class="dot dot-ok"></span> visitado <span class="dot dot-rot"></span> no roteiro</div>
     </section>
   </main>
+
+  <section class="faq" id="faq" aria-labelledby="faq-titulo">
+    <h2 id="faq-titulo">❓ Perguntas frequentes</h2>
+    <input id="faq-busca" type="search" placeholder="Digite sua dúvida, por exemplo: quanto custa o trem para Sintra?" aria-label="Buscar nas perguntas frequentes">
+    <div id="faq-lista"></div>
+    <p id="faq-vazio" class="faq-vazio" hidden>Nenhuma pergunta encontrada. Tente outras palavras.</p>
+  </section>
 
   <footer class="rodape">Fotos: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> / Wikipédia, com licenças livres. Mapa © OpenStreetMap.</footer>
 
@@ -46,5 +64,6 @@
   <script src="dados.js"></script>
   <script src="imagens.js"></script>
   <script src="app.js"></script>
+  <script src="faq.js"></script>
 </body>
 </html>

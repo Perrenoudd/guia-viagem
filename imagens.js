@@ -138,3 +138,8 @@ window.CAPAS = {
   argentina: "Glaciar Perito Moreno",
   peru: "Machu Picchu"
 };
+
+/* Enquadramento da capa (posição horizontal e vertical do recorte) */
+window.CAPAS_FOCO = {
+  brasil: "50% 15%"
+};

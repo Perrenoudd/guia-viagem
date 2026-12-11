@@ -82,7 +82,11 @@
     buscarFoto(el.dataset.foto, function (src) {
       if (!src) return;
       var img = new Image(); img.alt = el.dataset.alt || "";      img.onload = function () { el.appendChild(img); el.classList.add("pronta"); };
-      img.src = src;
+      // capa grande: tenta 1920px e volta para o tamanho padrão se não existir
+      if (el.dataset.grande) {
+        img.onerror = function () { img.onerror = null; img.src = src; };
+        img.src = src.replace("/960px-", "/1920px-");
+      } else img.src = src;
     });
   }
   function carregarFotos(raiz) {
@@ -160,7 +164,7 @@
     if (it.dist) extra += '<span class="tag">⏱ ' + esc(it.dur) + "</span><span class=\"tag\">📏 " + esc(it.dist) + "</span>";
     else if (it.dur) extra += '<span class="tag">⏱ ' + esc(it.dur) + "</span>";
     var tit = tituloDe(it.nome);
-    var foto = tit ? '<div class="foto" data-foto="' + esc(tit) + '" data-alt="' + esc(it.nome) + '"><span class="ph">' + it.cat.ic + "</span></div>" : "";
+    var foto = '<div class="foto"' + (tit ? ' data-foto="' + esc(tit) + '" data-alt="' + esc(it.nome) + '"' : "") + '><span class="ph">' + it.cat.ic + "</span></div>";
     return '<article class="item' + (v ? " visitado" : "") + '">' + foto + '<h3><button data-act="foco" data-id="' + it.id + '">' + esc(it.nome) + '</button></h3>' +
       '<div class="sub">' + extra + esc(it.cidade || "") + "</div><p>" + esc(it.desc) + "</p>" +
       '<div class="acoes"><button data-act="foco" data-id="' + it.id + '">📍 No mapa</button>' +
@@ -171,15 +175,28 @@
     return '<article class="item"><h3>' + esc(t.de) + " → " + esc(t.para) + '</h3><div class="sub"><span class="tag">' + esc(t.modo) + '</span><span class="tag">⏱ ' + esc(t.tempo) + "</span></div></article>";
   }
 
+  function focoCapa(id) { return (window.CAPAS_FOCO || {})[id] || "50% 50%"; }
   function renderPaises() {
-    $("paises").innerHTML = window.PAISES.map(function (p) {
-      return '<button class="pasta' + (p === estado.pais ? " ativa" : "") + '" data-pais="' + p.id + '"><span class="bandeira">' + p.bandeira + "</span> 📁 " + esc(p.nome) + "</button>";
+    var el = $("paises");
+    // já montado: só troca o destaque, para as fotos não piscarem
+    if (el.children.length) {
+      Array.prototype.forEach.call(el.children, function (b) { b.classList.toggle("ativa", b.dataset.pais === estado.pais.id); });
+      return;
+    }
+    el.innerHTML = window.PAISES.map(function (p) {
+      var tit = (window.CAPAS || {})[p.id];
+      return '<button class="pasta' + (p === estado.pais ? " ativa" : "") + '" data-pais="' + p.id + '" style="--foco:' + focoCapa(p.id) + '">' +
+        (tit ? '<span class="foto" data-foto="' + esc(tit) + '"></span>' : "") +
+        '<span class="pasta-rotulo"><span class="bandeira">' + p.bandeira + "</span> 📁 " + esc(p.nome) + "</span></button>";
     }).join("");
+    carregarFotos(el);
   }
   function renderCapa() {
     var p = estado.pais, tit = (window.CAPAS || {})[p.id], c = $("capa");
+    if (c.dataset.atual === p.id) return;
+    c.dataset.atual = p.id; c.style.setProperty("--foco", focoCapa(p.id));
     var total = Object.keys(porId).filter(function (id) { return porId[id].pais === p; }).length;
-    c.innerHTML = '<div class="capa-foto"' + (tit ? ' data-foto="' + esc(tit) + '" data-alt="' + esc(p.nome) + '"' : "") + '></div>' +
+    c.innerHTML = '<div class="capa-foto"' + (tit ? ' data-foto="' + esc(tit) + '" data-alt="' + esc(p.nome) + '" data-grande="1"' : "") + '></div>' +
       '<div class="capa-txt"><span class="capa-flag">' + p.bandeira + "</span><h1>" + esc(p.nome) + "</h1><p>" + total + " lugares para conhecer</p></div>";
     var f = c.querySelector(".capa-foto");
     if (tit) { f.classList.add("foto"); carregarFotos(c); }
@@ -309,6 +326,7 @@
     } else if (b.dataset.pais) {
       estado.pais = window.PAISES.filter(function (p) { return p.id === b.dataset.pais; })[0];
       estado.busca = ""; $("busca").value = ""; estado.tipo = "todos"; renderTudo(true);
+      window.scrollTo(0, 0); // sobe até a capa do país escolhido (a suavidade vem do CSS)
     } else if (b.dataset.cat) {
       estado.cat = b.dataset.cat; estado.busca = ""; $("busca").value = ""; estado.tipo = "todos"; renderTudo(true);
     } else if (b.dataset.tipo) {
