@@ -2,7 +2,7 @@
    IMAGENS
    As fotos vêm da Wikipédia / Wikimedia Commons (licenças livres),
    buscadas pelo título do artigo. Formato:  "Nome do lugar": "Título do artigo"
-   Para outro idioma use o prefixo:  "en:Título". Para uma foto específica do Commons: "commons:File:Nome.jpg".
+   Para outro idioma use o prefixo:  "en:Título" ou "fr:Título". Para uma foto específica do Commons: "commons:File:Nome.jpg".
    Lugares sem entrada aqui aparecem com um fundo colorido e um ícone.
    ============================================================ */
 window.IMAGENS = {
@@ -126,7 +126,52 @@ window.IMAGENS = {
   "Lago Titicaca": "Lago Titicaca",
   "Montanha Colorida (Vinicunca)": "en:Vinicunca",
   "Vale Sagrado": "Vale Sagrado dos Incas",
-  "Inti Raymi": "Inti Raymi"
+  "Inti Raymi": "Inti Raymi",
+  /* França */
+  "Torre Eiffel": "Torre Eiffel",
+  "Museu do Louvre": "Museu do Louvre",
+  "Catedral de Notre-Dame": "Catedral de Notre-Dame de Paris",
+  "Arco do Triunfo": "Arco do Triunfo",
+  "Sacré-Cœur": "Basílica de Sacré Cœur",
+  "Museu d'Orsay": "Museu d'Orsay",
+  "Palácio de Versalhes": "Palácio de Versalhes",
+  "Basílica de Notre-Dame de Fourvière": "Basílica de Notre-Dame de Fourvière",
+  "Vieux Lyon": "en:Vieux Lyon",
+  "Teatros romanos de Fourvière": "en:Ancient Theatre of Fourvière",
+  "Croissant": "Croissant",
+  "Macarons": "Macaron",
+  "Sopa de cebola": "en:French onion soup",
+  "Steak frites": "en:Steak frites",
+  "Quenelle de Lyon": "en:Quenelle",
+  "Salada lionesa": "fr:Salade lyonnaise",
+  "Fondue savoyarde": "fr:Fondue savoyarde",
+  "Tartiflette": "en:Tartiflette",
+  "Raclette": "Raclette",
+  "Tarte aux pralines": "fr:Tarte aux pralines",
+  "Mont Blanc": "Monte Branco",
+  "Mer de Glace": "Mer de Glace",
+  "Lac Blanc": "fr:Lac Blanc (aiguilles Rouges)",
+  "Aiguille du Midi": "Aiguille du Midi",
+  "Margens do Sena": "Rio Sena",
+  "Jardim de Luxemburgo": "Jardim de Luxemburgo",
+  "Parc de la Tête d'Or": "fr:Parc de la Tête-d'Or",
+  "Cruzeiro pelo Sena": "en:Bateaux Parisiens",
+  "Show no Moulin Rouge": "Moulin Rouge",
+  "Fête des Lumières": "en:Fête des Lumières",
+  "Jantar num bouchon lionês": "en:Bouchon lyonnais",
+  "Teleférico da Aiguille du Midi": "Aiguille du Midi",
+  "Tramway du Mont-Blanc": "en:Mont Blanc Tramway",
+  "Tarde em Montmartre": "Montmartre",
+  "Galeries Lafayette": "Galeries Lafayette",
+  "Le Bon Marché": "Le Bon Marché",
+  "Shakespeare and Company": "en:Shakespeare and Company (bookstore)",
+  "Marché aux Puces de Saint-Ouen": "en:Marché aux Puces de Saint-Ouen",
+  "Tour du Mont Blanc": "fr:Sentier de grande randonnée Tour du Mont-Blanc",
+  "Les Halles de Lyon Paul Bocuse": "fr:Halles de Lyon-Paul Bocuse",
+  "Lac Blanc (a partir de La Flégère)": "fr:Lac Blanc (aiguilles Rouges)",
+  "Grand Balcon Sud": "fr:Grand Balcon Sud",
+  "Coulée verte René-Dumont": "en:Promenade plantée",
+  "Traboules de Lyon": "en:Traboule"
 };
 
 /* Foto de capa de cada país (título do artigo) */
@@ -136,7 +181,8 @@ window.CAPAS = {
   japao: "Monte Fuji",
   italia: "Coliseu",
   argentina: "Glaciar Perito Moreno",
-  peru: "Machu Picchu"
+  peru: "Machu Picchu",
+  franca: "Torre Eiffel"
 };
 
 /* Enquadramento da capa (posição horizontal e vertical do recorte) */

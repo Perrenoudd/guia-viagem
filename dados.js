@@ -428,5 +428,86 @@ window.PAISES = [
       { de: "Lima", para: "Ica", modo: "Ônibus", tempo: "~4h30" },
       { de: "Ollantaytambo", para: "Aguas Calientes", modo: "Trem", tempo: "~1h40" }
     ]
+  },
+  {
+    id: "franca", nome: "França", bandeira: "🇫🇷", centro: [47.0, 4.5], zoom: 6,
+    pontos: [
+      { nome: "Torre Eiffel", cidade: "Paris", desc: "O símbolo de Paris, com elevador ou escadas até o topo e vista da cidade inteira.", lat: 48.8584, lng: 2.2945 },
+      { nome: "Museu do Louvre", cidade: "Paris", desc: "O maior museu de arte do mundo, com a Mona Lisa e a pirâmide de vidro na entrada.", lat: 48.8606, lng: 2.3376 },
+      { nome: "Catedral de Notre-Dame", cidade: "Paris", desc: "Catedral gótica na Île de la Cité, reaberta depois do incêndio de 2019.", lat: 48.853, lng: 2.3499 },
+      { nome: "Arco do Triunfo", cidade: "Paris", desc: "Monumento no fim da Champs-Élysées, com mirante no topo.", lat: 48.8738, lng: 2.295 },
+      { nome: "Sacré-Cœur", cidade: "Paris (Montmartre)", desc: "Basílica branca no ponto mais alto da cidade, cercada por ruelas de artistas.", lat: 48.8867, lng: 2.3431 },
+      { nome: "Museu d'Orsay", cidade: "Paris", desc: "Antiga estação de trem com a maior coleção de impressionistas do mundo.", lat: 48.86, lng: 2.3266 },
+      { nome: "Palácio de Versalhes", cidade: "Versalhes (arredores de Paris)", desc: "Palácio de Luís XIV com a Galeria dos Espelhos e jardins enormes.", lat: 48.8049, lng: 2.1204 },
+      { nome: "Basílica de Notre-Dame de Fourvière", cidade: "Lyon", desc: "Basílica no alto da colina, com vista de toda a cidade.", lat: 45.7622, lng: 4.8227 },
+      { nome: "Vieux Lyon", cidade: "Lyon", desc: "Bairro renascentista com ruas de pedra e os passadiços cobertos chamados traboules.", lat: 45.764, lng: 4.8273 },
+      { nome: "Teatros romanos de Fourvière", cidade: "Lyon", desc: "Anfiteatro romano do século I, ainda usado em festivais de verão.", lat: 45.7597, lng: 4.82 }
+    ],
+    comidas: [
+      { nome: "Croissant", cidade: "Paris", desc: "Folhado de manteiga, melhor comido quentinho numa boulangerie pela manhã.", lat: 48.8566, lng: 2.3522 },
+      { nome: "Macarons", cidade: "Paris", desc: "Docinhos de amêndoa recheados, vendidos em confeitarias clássicas.", lat: 48.8640, lng: 2.3270 },
+      { nome: "Sopa de cebola", cidade: "Paris", desc: "Sopa gratinada com queijo e pão, clássico dos bistrôs.", lat: 48.8606, lng: 2.3470 },
+      { nome: "Steak frites", cidade: "Paris", desc: "Bife com batata frita, o prato simples e certeiro dos bistrôs.", lat: 48.8530, lng: 2.3340 },
+      { nome: "Quenelle de Lyon", cidade: "Lyon", desc: "Bolinho leve de peixe ou carne em molho cremoso, especialidade da cidade.", lat: 45.7640, lng: 4.8357 },
+      { nome: "Salada lionesa", cidade: "Lyon", desc: "Salada com bacon, croutons e ovo poché, servida nos bouchons.", lat: 45.7640, lng: 4.8357 },
+      { nome: "Tarte aux pralines", cidade: "Lyon", desc: "Torta de amêndoas caramelizadas cor-de-rosa, doce típico lionês.", lat: 45.7578, lng: 4.8320 },
+      { nome: "Fondue savoyarde", cidade: "Chamonix", desc: "Queijos derretidos da Saboia para mergulhar o pão.", lat: 45.9237, lng: 6.8694 },
+      { nome: "Tartiflette", cidade: "Chamonix", desc: "Gratinado de batata, bacon, cebola e queijo reblochon, ideal depois de uma trilha.", lat: 45.9237, lng: 6.8694 },
+      { nome: "Raclette", cidade: "Chamonix", desc: "Queijo derretido e raspado sobre batatas e frios.", lat: 45.9237, lng: 6.8694 }
+    ],
+    paisagens: [
+      { nome: "Mont Blanc", cidade: "Chamonix (Alta Saboia)", desc: "O pico mais alto dos Alpes, com 4.806 m, na fronteira com a Itália.", lat: 45.8326, lng: 6.8652 },
+      { nome: "Mer de Glace", cidade: "Chamonix", desc: "A maior geleira da França, que se chega de trenzinho a partir de Chamonix.", lat: 45.9319, lng: 6.9272 },
+      { nome: "Lac Blanc", cidade: "Chamonix", desc: "Lago de altitude que reflete as Aiguilles de Chamonix e o Mont Blanc.", lat: 45.9686, lng: 6.8885 },
+      { nome: "Aiguille du Midi", cidade: "Chamonix", desc: "Agulha de granito a 3.842 m, alcançada por teleférico.", lat: 45.8788, lng: 6.8873 },
+      { nome: "Margens do Sena", cidade: "Paris", desc: "Cais e pontes patrimônio mundial da Unesco, ótimos para caminhar no fim da tarde.", lat: 48.8566, lng: 2.3426 },
+      { nome: "Jardim de Luxemburgo", cidade: "Paris", desc: "Jardim clássico com lago, estátuas e cadeiras verdes para descansar.", lat: 48.8462, lng: 2.3371 },
+      { nome: "Parc de la Tête d'Or", cidade: "Lyon", desc: "O maior parque urbano da França, com lago, jardim botânico e zoológico gratuito.", lat: 45.7787, lng: 4.8556 }
+    ],
+    experiencias: [
+      { nome: "Cruzeiro pelo Sena", cidade: "Paris", desc: "Passeio de barco passando por Louvre, Notre-Dame e Torre Eiffel.", lat: 48.8584, lng: 2.2944 },
+      { nome: "Show no Moulin Rouge", cidade: "Paris", desc: "O cabaré mais famoso do mundo, em Pigalle. Reserve com antecedência.", lat: 48.8841, lng: 2.3323 },
+      { nome: "Fête des Lumières", cidade: "Lyon", desc: "Festival de luzes que ilumina a cidade por 4 dias, perto de 8 de dezembro.", lat: 45.7640, lng: 4.8357 },
+      { nome: "Jantar num bouchon lionês", cidade: "Lyon", desc: "Restaurantes tradicionais com cozinha caseira e porções fartas.", lat: 45.7655, lng: 4.8350 },
+      { nome: "Teleférico da Aiguille du Midi", cidade: "Chamonix", desc: "Subida de 20 min até 3.842 m, com o mirante de vidro Pas dans le Vide.", lat: 45.8788, lng: 6.8873 },
+      { nome: "Tramway du Mont-Blanc", cidade: "Saint-Gervais-les-Bains", desc: "Trenzinho de cremalheira de verão que sobe até perto da geleira de Bionnassay.", lat: 45.8935, lng: 6.7125 },
+      { nome: "Tarde em Montmartre", cidade: "Paris", desc: "Praça des Tertres, artistas de rua e cafés entre ladeiras.", lat: 48.8867, lng: 2.3408 }
+    ],
+    lojas: [
+      { nome: "Galeries Lafayette", cidade: "Paris", desc: "Loja de departamentos com cúpula de vitral e terraço com vista.", lat: 48.8738, lng: 2.332 },
+      { nome: "Le Bon Marché", cidade: "Paris", desc: "A loja de departamentos mais antiga do mundo, com uma grande mercearia gourmet ao lado.", lat: 48.8512, lng: 2.3239 },
+      { nome: "Shakespeare and Company", cidade: "Paris", desc: "Livraria em inglês icônica, em frente a Notre-Dame.", lat: 48.8526, lng: 2.3471 },
+      { nome: "Marché aux Puces de Saint-Ouen", cidade: "Paris", desc: "Um dos maiores mercados de antiguidades do mundo, de sábado a segunda.", lat: 48.9017, lng: 2.3427 },
+      { nome: "Les Halles de Lyon Paul Bocuse", cidade: "Lyon", desc: "Mercado coberto de queijos, charcutaria e doces, para comer no balcão.", lat: 45.7455, lng: 4.8505 },
+      { nome: "Marché Saint-Antoine", cidade: "Lyon", desc: "Feira de rua nas margens do Saône, todas as manhãs exceto segunda.", lat: 45.7673, lng: 4.8302 }
+    ],
+    hospedagem: [
+      { nome: "Hostels no Marais", cidade: "Paris", tipo: "hostel", faixa: 1, desc: "Região sugerida: bairro central, perto de museus e do metrô.", lat: 48.8575, lng: 2.3622 },
+      { nome: "Hotéis no Quartier Latin", cidade: "Paris", tipo: "hotel", faixa: 2, desc: "Região sugerida: perto de Notre-Dame, Sorbonne e muitos restaurantes.", lat: 48.8503, lng: 2.3444 },
+      { nome: "Apartamentos em Montmartre", cidade: "Paris", tipo: "aluguel", faixa: 2, desc: "Região sugerida: bairro tranquilo no alto, com vilarejo e vista.", lat: 48.8867, lng: 2.3408 },
+      { nome: "Ritz Paris", cidade: "Paris", tipo: "hotel", faixa: 3, desc: "Hotel de luxo histórico na Place Vendôme.", lat: 48.868, lng: 2.3295 },
+      { nome: "Hotéis na Presqu'île", cidade: "Lyon", tipo: "hotel", faixa: 2, desc: "Região sugerida: centro entre os rios Ródano e Saône, perto de tudo.", lat: 45.7578, lng: 4.8320 },
+      { nome: "Hostels em Vieux Lyon", cidade: "Lyon", tipo: "hostel", faixa: 1, desc: "Região sugerida: bairro histórico, perto do funicular de Fourvière.", lat: 45.7640, lng: 4.8273 },
+      { nome: "Hostels e hotéis em Chamonix", cidade: "Chamonix", tipo: "hostel", faixa: 2, desc: "Região sugerida: centro da vila, base para trilhas e teleféricos.", lat: 45.9237, lng: 6.8694 },
+      { nome: "Refúgios do Tour du Mont Blanc", cidade: "Percurso do TMB", tipo: "pousada", faixa: 2, desc: "Refúgios de montanha com jantar e café da manhã. Reserve com meses de antecedência.", lat: 45.7873, lng: 6.7260 },
+      { nome: "Camping em Les Houches", cidade: "Les Houches", tipo: "camping", faixa: 1, desc: "Região sugerida: início oficial da trilha, perto de Chamonix.", lat: 45.8903, lng: 6.7978 }
+    ],
+    rotas: [
+      { nome: "Tour du Mont Blanc", tipo: "Trilha", dur: "10 a 11 dias", dist: "~170 km", desc: "Circuito ao redor do Mont Blanc, passando por França, Itália e Suíça. A temporada vai de meados de junho a meados de setembro.", lat: 45.8903, lng: 6.7978 },
+      { nome: "Lac Blanc (a partir de La Flégère)", tipo: "Trilha", dur: "3 a 4 h", dist: "~7 km", desc: "Caminhada curta com vista para o Mont Blanc; boa para quem não faz o circuito inteiro.", lat: 45.9686, lng: 6.8885 },
+      { nome: "Grand Balcon Sud", tipo: "Trilha", dur: "5 a 6 h", dist: "~14 km", desc: "Trilha em balcão sobre o vale de Chamonix, de frente para as geleiras.", lat: 45.9217, lng: 6.9020 },
+      { nome: "Coulée verte René-Dumont", tipo: "Passeio a pé", dur: "1 h", dist: "~4,5 km", desc: "Trilho elevado de trem transformado em passeio arborizado, em Paris.", lat: 48.8486, lng: 2.3771 },
+      { nome: "Traboules de Lyon", tipo: "Passeio a pé", dur: "1 a 2 h", dist: "~3 km", desc: "Passadiços cobertos entre prédios, em Vieux Lyon e Croix-Rousse.", lat: 45.7746, lng: 4.8318 }
+    ],
+    transportes: [
+      { de: "Paris", para: "Lyon", modo: "Trem (TGV)", tempo: "~2h" },
+      { de: "Paris (Aeroporto CDG)", para: "Centro de Paris", modo: "Trem (RER B)", tempo: "~35 min" },
+      { de: "Paris", para: "Versalhes", modo: "Trem (RER C)", tempo: "~40 min" },
+      { de: "Lyon (Aeroporto)", para: "Centro de Lyon", modo: "Trem (Rhônexpress)", tempo: "~30 min" },
+      { de: "Lyon", para: "Chamonix", modo: "Ônibus", tempo: "~3h30 a 4h" },
+      { de: "Genebra (Aeroporto)", para: "Chamonix", modo: "Van ou ônibus", tempo: "~1h30" },
+      { de: "Chamonix", para: "Les Houches", modo: "Ônibus ou trem", tempo: "~20 min" },
+      { de: "Chamonix", para: "Courmayeur (Itália)", modo: "Ônibus", tempo: "~45 min" }
+    ]
   }
 ];

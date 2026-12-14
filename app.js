@@ -55,6 +55,7 @@
         ativos++;
         var host = "pt.wikipedia.org", t = titulo;
         if (titulo.indexOf("en:") === 0) { host = "en.wikipedia.org"; t = titulo.slice(3); }
+        else if (titulo.indexOf("fr:") === 0) { host = "fr.wikipedia.org"; t = titulo.slice(3); }
         else if (titulo.indexOf("commons:") === 0) { host = "commons.wikimedia.org"; t = titulo.slice(8); }
         var url = "https://" + host + "/api/rest_v1/page/summary/" + encodeURIComponent(t.replace(/ /g, "_"));
         fetch(url).then(function (r) {
