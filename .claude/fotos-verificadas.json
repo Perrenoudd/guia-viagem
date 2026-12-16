@@ -1,0 +1,666 @@
+{
+  "Cataratas do Iguaçu": {
+    "titulo": "Cataratas do Iguaçu",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Centro Histórico de Ouro Preto": {
+    "titulo": "Ouro Preto",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cristo Redentor": {
+    "titulo": "Cristo Redentor",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Escadaria Selarón": {
+    "titulo": "Escadaria Selarón",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pão de Açúcar": {
+    "titulo": "Morro do Pão de Açúcar",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pelourinho": {
+    "titulo": "Pelourinho",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Teatro Amazonas": {
+    "titulo": "Teatro Amazonas",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Paraty histórica": {
+    "titulo": "Paraty",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Acarajé": {
+    "titulo": "Acarajé",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Feijoada": {
+    "titulo": "Feijoada",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Moqueca capixaba": {
+    "titulo": "Moqueca",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pão de queijo": {
+    "titulo": "Pão de queijo",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tacacá": {
+    "titulo": "Tacacá",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Chapada Diamantina": {
+    "titulo": "Chapada Diamantina",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Fernando de Noronha": {
+    "titulo": "Fernando de Noronha",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Jericoacoara": {
+    "titulo": "Jericoacoara (Ceará)",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lençóis Maranhenses": {
+    "titulo": "Parque Nacional dos Lençóis Maranhenses",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pantanal": {
+    "titulo": "Pantanal",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Monte Roraima": {
+    "titulo": "Monte Roraima",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mercado Municipal de São Paulo": {
+    "titulo": "Mercado Municipal de São Paulo",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Ver-o-Peso": {
+    "titulo": "Mercado Ver-o-Peso",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mercado Modelo": {
+    "titulo": "Mercado Modelo",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Castelo de São Jorge": {
+    "titulo": "Castelo de São Jorge",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Livraria Lello": {
+    "titulo": "Livraria Lello",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mosteiro dos Jerónimos": {
+    "titulo": "Mosteiro dos Jerónimos",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Palácio da Pena": {
+    "titulo": "Palácio Nacional da Pena",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Torre de Belém": {
+    "titulo": "Torre de Belém",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Torre dos Clérigos": {
+    "titulo": "Torre dos Clérigos",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Universidade de Coimbra": {
+    "titulo": "Universidade de Coimbra",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pastel de nata": {
+    "titulo": "Pastel de nata",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Francesinha": {
+    "titulo": "Francesinha",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Bacalhau à Brás": {
+    "titulo": "Bacalhau à Brás",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cabo da Roca": {
+    "titulo": "Cabo da Roca",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Gruta de Benagil": {
+    "titulo": "commons:File:A Catedral de Benagil.JPG",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lagoa das Sete Cidades": {
+    "titulo": "Lagoa das Sete Cidades",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Parque Nacional da Peneda-Gerês": {
+    "titulo": "Parque Nacional da Peneda-Gerês",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pico do Arieiro": {
+    "titulo": "Pico do Arieiro",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Praia da Marinha": {
+    "titulo": "Praia da Marinha",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Vale do Douro": {
+    "titulo": "Alto Douro Vinhateiro",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Passadiços do Paiva": {
+    "titulo": "Passadiços do Paiva",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Time Out Market": {
+    "titulo": "Mercado da Ribeira",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mercado do Bolhão": {
+    "titulo": "Mercado do Bolhão",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Castelo de Himeji": {
+    "titulo": "Castelo de Himeji",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Fushimi Inari": {
+    "titulo": "Fushimi Inari-taisha",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Kinkaku-ji": {
+    "titulo": "Kinkaku-ji",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Parque Memorial da Paz": {
+    "titulo": "Parque Memorial da Paz de Hiroshima",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Santuário Itsukushima": {
+    "titulo": "Santuário Itsukushima",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Senso-ji": {
+    "titulo": "Sensō-ji",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Todai-ji": {
+    "titulo": "Tōdai-ji",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Torre de Tóquio": {
+    "titulo": "Torre de Tóquio",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Sushi": {
+    "titulo": "Sushi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Ramen tonkotsu": {
+    "titulo": "Rámen",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Takoyaki": {
+    "titulo": "Takoyaki",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Okonomiyaki": {
+    "titulo": "Okonomiyaki",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Bambuzal de Arashiyama": {
+    "titulo": "Floresta de Bambu (Quioto, Japão)",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Monte Fuji": {
+    "titulo": "Monte Fuji",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Shirakawa-go": {
+    "titulo": "en:Shirakawa-gō",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cruzamento de Shibuya": {
+    "titulo": "Cruzamento de Shibuya",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Akihabara": {
+    "titulo": "Akihabara",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Ginza": {
+    "titulo": "Ginza",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Basílica de São Pedro": {
+    "titulo": "Basílica de São Pedro",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Coliseu": {
+    "titulo": "Coliseu",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Duomo de Milão": {
+    "titulo": "Catedral de Milão",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Fontana di Trevi": {
+    "titulo": "Fontana di Trevi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Galleria degli Uffizi": {
+    "titulo": "Galeria Uffizi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Piazza San Marco": {
+    "titulo": "Praça de São Marcos",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pompeia": {
+    "titulo": "Pompeia",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Torre de Pisa": {
+    "titulo": "Torre de Pisa",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cannoli": {
+    "titulo": "Cannoli",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Carbonara": {
+    "titulo": "Spaghetti alla carbonara",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pizza napolitana": {
+    "titulo": "Pizza napolitana",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tiramisù": {
+    "titulo": "Tiramisù",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Capri e a Gruta Azul": {
+    "titulo": "Capri",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cinque Terre": {
+    "titulo": "Cinque Terre",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Costa Amalfitana": {
+    "titulo": "Costa Amalfitana",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Dolomitas": {
+    "titulo": "Dolomitas",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lago di Como": {
+    "titulo": "Lago de Como",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Monte Etna": {
+    "titulo": "Etna",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Gôndola": {
+    "titulo": "Gôndola",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mercado do Rialto": {
+    "titulo": "commons:File:Pescaria Rialto Venice.jpg",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Caminito": {
+    "titulo": "Caminito",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Casa Rosada": {
+    "titulo": "Casa Rosada",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cataratas do Iguazú (lado argentino)": {
+    "titulo": "Cataratas do Iguaçu",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cemitério da Recoleta": {
+    "titulo": "Cemitério da Recoleta",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Geleira Perito Moreno": {
+    "titulo": "Glaciar Perito Moreno",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Obelisco": {
+    "titulo": "Obelisco de Buenos Aires",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Quebrada de Humahuaca": {
+    "titulo": "Quebrada de Humahuaca",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Teatro Colón": {
+    "titulo": "Teatro Colón",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Asado": {
+    "titulo": "en:Asado",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Alfajor": {
+    "titulo": "Alfajor",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Empanadas salteñas": {
+    "titulo": "Empanada",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cerro de los Siete Colores": {
+    "titulo": "en:Cerro de los Siete Colores",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cerro Fitz Roy": {
+    "titulo": "Monte Fitz Roy",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lago Nahuel Huapi": {
+    "titulo": "Lago Nahuel Huapi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Península Valdés": {
+    "titulo": "Península Valdés",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Parque Provincial Aconcágua": {
+    "titulo": "Aconcágua",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Ushuaia": {
+    "titulo": "Ushuaia",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "El Ateneo Grand Splendid": {
+    "titulo": "El Ateneo Grand Splendid",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Centro Histórico de Lima": {
+    "titulo": "Centro Histórico de Lima",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Chan Chan": {
+    "titulo": "Chan Chan",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Huaca Pucllana": {
+    "titulo": "Huaca Pucllana",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Linhas de Nazca": {
+    "titulo": "Linhas de Nazca",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Machu Picchu": {
+    "titulo": "Machu Picchu",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Ollantaytambo": {
+    "titulo": "Ollantaytambo",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Plaza de Armas": {
+    "titulo": "en:Plaza de Armas (Cusco)",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Sacsayhuamán": {
+    "titulo": "Sacsayhuamán",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Ceviche": {
+    "titulo": "Ceviche",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lomo saltado": {
+    "titulo": "en:Lomo saltado",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Pisco sour": {
+    "titulo": "Pisco sour",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cañón del Colca": {
+    "titulo": "en:Colca Canyon",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Huacachina": {
+    "titulo": "Huacachina",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lago Titicaca": {
+    "titulo": "Lago Titicaca",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Montanha Colorida (Vinicunca)": {
+    "titulo": "en:Vinicunca",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Vale Sagrado": {
+    "titulo": "Vale Sagrado dos Incas",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Inti Raymi": {
+    "titulo": "Inti Raymi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Torre Eiffel": {
+    "titulo": "Torre Eiffel",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Museu do Louvre": {
+    "titulo": "Museu do Louvre",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Catedral de Notre-Dame": {
+    "titulo": "Catedral de Notre-Dame de Paris",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Arco do Triunfo": {
+    "titulo": "Arco do Triunfo",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Sacré-Cœur": {
+    "titulo": "Basílica de Sacré Cœur",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Museu d'Orsay": {
+    "titulo": "Museu d'Orsay",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Palácio de Versalhes": {
+    "titulo": "Palácio de Versalhes",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Basílica de Notre-Dame de Fourvière": {
+    "titulo": "Basílica de Notre-Dame de Fourvière",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Vieux Lyon": {
+    "titulo": "en:Vieux Lyon",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Teatros romanos de Fourvière": {
+    "titulo": "en:Ancient Theatre of Fourvière",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Croissant": {
+    "titulo": "Croissant",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Macarons": {
+    "titulo": "Macaron",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Sopa de cebola": {
+    "titulo": "en:French onion soup",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Steak frites": {
+    "titulo": "en:Steak frites",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Quenelle de Lyon": {
+    "titulo": "en:Quenelle",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Salada lionesa": {
+    "titulo": "fr:Salade lyonnaise",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Fondue savoyarde": {
+    "titulo": "fr:Fondue savoyarde",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tartiflette": {
+    "titulo": "en:Tartiflette",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Raclette": {
+    "titulo": "Raclette",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tarte aux pralines": {
+    "titulo": "fr:Tarte aux pralines",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mont Blanc": {
+    "titulo": "Monte Branco",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Mer de Glace": {
+    "titulo": "Mer de Glace",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lac Blanc": {
+    "titulo": "fr:Lac Blanc (aiguilles Rouges)",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Aiguille du Midi": {
+    "titulo": "Aiguille du Midi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Margens do Sena": {
+    "titulo": "Rio Sena",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Jardim de Luxemburgo": {
+    "titulo": "Jardim de Luxemburgo",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Parc de la Tête d'Or": {
+    "titulo": "fr:Parc de la Tête-d'Or",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Cruzeiro pelo Sena": {
+    "titulo": "en:Bateaux Parisiens",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Show no Moulin Rouge": {
+    "titulo": "Moulin Rouge",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Fête des Lumières": {
+    "titulo": "en:Fête des Lumières",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Jantar num bouchon lionês": {
+    "titulo": "en:Bouchon lyonnais",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Teleférico da Aiguille du Midi": {
+    "titulo": "Aiguille du Midi",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tramway du Mont-Blanc": {
+    "titulo": "en:Mont Blanc Tramway",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tarde em Montmartre": {
+    "titulo": "Montmartre",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Galeries Lafayette": {
+    "titulo": "Galeries Lafayette",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Le Bon Marché": {
+    "titulo": "Le Bon Marché",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Shakespeare and Company": {
+    "titulo": "en:Shakespeare and Company (bookstore)",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Marché aux Puces de Saint-Ouen": {
+    "titulo": "en:Marché aux Puces de Saint-Ouen",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Tour du Mont Blanc": {
+    "titulo": "fr:Sentier de grande randonnée Tour du Mont-Blanc",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Les Halles de Lyon Paul Bocuse": {
+    "titulo": "fr:Halles de Lyon-Paul Bocuse",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Lac Blanc (a partir de La Flégère)": {
+    "titulo": "fr:Lac Blanc (aiguilles Rouges)",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Grand Balcon Sud": {
+    "titulo": "fr:Grand Balcon Sud",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Coulée verte René-Dumont": {
+    "titulo": "en:Promenade plantée",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "Traboules de Lyon": {
+    "titulo": "en:Traboule",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:brasil": {
+    "titulo": "Cristo Redentor",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:portugal": {
+    "titulo": "Torre de Belém",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:japao": {
+    "titulo": "Monte Fuji",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:italia": {
+    "titulo": "Coliseu",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:argentina": {
+    "titulo": "Glaciar Perito Moreno",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:peru": {
+    "titulo": "Machu Picchu",
+    "mostra": "anterior à regra, não verificada"
+  },
+  "capa:franca": {
+    "titulo": "Torre Eiffel",
+    "mostra": "anterior à regra, não verificada"
+  }
+}

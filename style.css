@@ -151,6 +151,18 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
   .abas { flex-wrap: nowrap; overflow-x: auto; }
   .aba { white-space: nowrap; }
   .lista { grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+
+  /* alvos de toque com pelo menos 32px */
+  button, select, .link-faq, .faq-item summary { min-height: 32px; }
+  .link-faq, .btn-roteiro { display: inline-flex; align-items: center; justify-content: center; min-width: 32px; }
+  #busca, #faq-busca { min-height: 36px; font-size: 16px; } /* 16px evita o zoom automático do iPhone */
+  .item h3 button { display: inline-block; min-height: 32px; padding: 4px 0; }
+  .dlg-topo button, .r-linha button { min-width: 32px; }
+  .faq-item summary { padding: 4px 0; }
+}
+/* telas estreitas: o topo mostra só os ícones, para a busca caber */
+@media (max-width: 420px) {
+  .rotulo { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
