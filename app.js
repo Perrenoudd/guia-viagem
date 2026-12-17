@@ -198,7 +198,7 @@
     c.dataset.atual = p.id; c.style.setProperty("--foco", focoCapa(p.id));
     var total = Object.keys(porId).filter(function (id) { return porId[id].pais === p; }).length;
     c.innerHTML = '<div class="capa-foto"' + (tit ? ' data-foto="' + esc(tit) + '" data-alt="' + esc(p.nome) + '" data-grande="1"' : "") + '></div>' +
-      '<div class="capa-txt"><span class="capa-flag">' + p.bandeira + "</span><h1>" + esc(p.nome) + "</h1><p>" + total + " lugares para conhecer</p></div>";
+      '<div class="capa-txt"><span class="capa-flag">' + p.bandeira + "</span><h2>" + esc(p.nome) + "</h2><p>" + total + " lugares para conhecer</p></div>";
     var f = c.querySelector(".capa-foto");
     if (tit) { f.classList.add("foto"); carregarFotos(c); }
   }
@@ -208,6 +208,7 @@
     var pct = ids.length ? Math.round((n / ids.length) * 100) : 0;
     $("progresso").innerHTML = "<strong>" + esc(estado.pais.nome) + "</strong>: " + n + " de " + ids.length + " lugares visitados (" + pct + '%)<div class="barra"><i style="width:' + pct + '%"></i></div>';
     $("cont-roteiro").textContent = roteiro.length;
+    $("btn-roteiro").hidden = !roteiro.length;
   }
   function renderAbas() {
     $("abas").innerHTML = CATS.map(function (c) {
@@ -315,6 +316,51 @@
     $("roteiro-corpo").innerHTML = html || '<div class="vazio">Seu roteiro está vazio. Use "+ Roteiro" nos lugares que você quer visitar.</div>';
   }
 
+  /* ---------- roteiros de exemplo (primeira dobra) ---------- */
+  // "foto" é a chave em imagens.js; os lugares são os mesmos nomes de dados.js
+  var EXEMPLOS = [
+    { titulo: "Paris", foto: "Selfie de um turista com a Torre Eiffel ao fundo, em Paris",
+      lugares: ["Torre Eiffel", "Museu do Louvre", "Margens do Sena", "Croissant"] },
+    { titulo: "Cusco e Machu Picchu", foto: "Selfie de um turista com as ruínas de Machu Picchu ao fundo",
+      lugares: ["Sacsayhuamán", "Vale Sagrado", "Ollantaytambo", "Machu Picchu"] }
+  ];
+  function iniciarCarrossel() {
+    var el = $("carrossel"), atual = 0, relogio = null;
+    el.innerHTML = EXEMPLOS.map(function (x, i) {
+      var tit = tituloDe(x.foto);
+      var credito = tit && tit.indexOf("commons:") === 0
+        ? '<a class="credito" href="https://commons.wikimedia.org/wiki/' + encodeURIComponent(tit.slice(8).replace(/ /g, "_")) + '" target="_blank" rel="noopener">Autor e licença da foto</a>' : "";
+      return '<figure class="slide' + (i ? "" : " ativo") + '"' + (i ? ' aria-hidden="true" inert' : "") + '>' +
+        '<div class="foto" data-foto="' + esc(tit) + '" data-alt="' + esc(x.foto) + '"></div>' +
+        '<figcaption><span class="exemplo">Roteiro de exemplo</span><strong>' + esc(x.titulo) + "</strong><ol>" +
+        x.lugares.map(function (n) { return "<li>" + esc(n) + "</li>"; }).join("") + "</ol>" + credito + "</figcaption></figure>";
+    }).join("") + '<div class="pontos">' + EXEMPLOS.map(function (x, i) {
+      return '<button type="button" aria-label="Ver exemplo: ' + esc(x.titulo) + '"' + (i ? "" : ' aria-current="true"') + "></button>";
+    }).join("") + "</div>";
+    carregarFotos(el);
+    Array.prototype.forEach.call(el.querySelectorAll(".foto"), function (f) {
+      buscarFoto(f.dataset.foto, function (src) { if (src) f.style.setProperty("--img", 'url("' + src + '")'); });
+    });
+    var slides = el.querySelectorAll(".slide"), pontos = el.querySelectorAll(".pontos button");
+    function mostrar(n) {
+      atual = n;
+      Array.prototype.forEach.call(slides, function (s, i) {
+        s.classList.toggle("ativo", i === n); s.inert = i !== n;
+        if (i === n) s.removeAttribute("aria-hidden"); else s.setAttribute("aria-hidden", "true");
+        if (i === n) pontos[i].setAttribute("aria-current", "true"); else pontos[i].removeAttribute("aria-current");
+      });
+    }
+    // troca sozinho a cada 4 segundos; clicar num ponto mostra a foto e reinicia a contagem
+    function rodar() {
+      clearInterval(relogio);
+      relogio = setInterval(function () { mostrar((atual + 1) % slides.length); }, 4000);
+    }
+    Array.prototype.forEach.call(pontos, function (p, i) {
+      p.addEventListener("click", function () { mostrar(i); rodar(); });
+    });
+    rodar();
+  }
+
   /* ---------- eventos ---------- */
   document.addEventListener("click", function (e) {
     var b = e.target.closest("[data-act],[data-pais],[data-cat],[data-tipo]");
@@ -327,7 +373,7 @@
     } else if (b.dataset.pais) {
       estado.pais = window.PAISES.filter(function (p) { return p.id === b.dataset.pais; })[0];
       estado.busca = ""; $("busca").value = ""; estado.tipo = "todos"; renderTudo(true);
-      window.scrollTo(0, 0); // sobe até a capa do país escolhido (a suavidade vem do CSS)
+      $("capa").scrollIntoView(); // vai até a capa do país escolhido (a suavidade vem do CSS)
     } else if (b.dataset.cat) {
       estado.cat = b.dataset.cat; estado.busca = ""; $("busca").value = ""; estado.tipo = "todos"; renderTudo(true);
     } else if (b.dataset.tipo) {
@@ -335,6 +381,9 @@
     }
   });
   $("busca").addEventListener("input", function (e) { estado.busca = e.target.value; renderTudo(true); });
+  // quem busca a partir do topo precisa ver os resultados, que ficam abaixo da primeira dobra
+  $("busca").addEventListener("change", function (e) { if (e.target.value) $("progresso").scrollIntoView({ block: "center" }); });
+  $("btn-montar").addEventListener("click", function () { $("paises").scrollIntoView(); });
   $("btn-roteiro").addEventListener("click", function () { renderRoteiro(); $("dlg-roteiro").showModal(); });
   $("fechar-roteiro").addEventListener("click", function () { $("dlg-roteiro").close(); });
   $("limpar-roteiro").addEventListener("click", function () {
@@ -349,4 +398,5 @@
 
   iniciarMapa();
   renderTudo(true);
+  iniciarCarrossel();
 })();

@@ -8,8 +8,9 @@
     "mostra": "anterior à regra, não verificada"
   },
   "Cristo Redentor": {
-    "titulo": "Cristo Redentor",
-    "mostra": "anterior à regra, não verificada"
+    "titulo": "commons:File:Redentor Over Clouds 1.jpg",
+    "mostra": "A estátua do Cristo Redentor no topo do Corcovado ao nascer ou pôr do sol, com o mar de nuvens ao fundo",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Redentor_Over_Clouds_1.jpg/330px-Redentor_Over_Clouds_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "Escadaria Selarón": {
     "titulo": "Escadaria Selarón",
@@ -636,8 +637,9 @@
     "mostra": "anterior à regra, não verificada"
   },
   "capa:brasil": {
-    "titulo": "Cristo Redentor",
-    "mostra": "anterior à regra, não verificada"
+    "titulo": "commons:File:Redentor Over Clouds 1.jpg",
+    "mostra": "A estátua do Cristo Redentor no topo do Corcovado, no Rio de Janeiro, ao nascer ou pôr do sol, com o mar de nuvens embaixo",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Redentor_Over_Clouds_1.jpg/330px-Redentor_Over_Clouds_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
   },
   "capa:portugal": {
     "titulo": "Torre de Belém",
@@ -662,5 +664,30 @@
   "capa:franca": {
     "titulo": "Torre Eiffel",
     "mostra": "anterior à regra, não verificada"
+  },
+  "Turistas no mirante do Corcovado, com o Pão de Açúcar ao fundo": {
+    "titulo": "commons:File:Tourists overlooking Sugarloaf Mountain from Corcovado - Rio de Janeiro.jpg",
+    "mostra": "Multidão de turistas num mirante, com vista da baía de Guanabara e do Pão de Açúcar ao fundo, vistos de cima",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Tourists_overlooking_Sugarloaf_Mountain_from_Corcovado_-_Rio_de_Janeiro.jpg/330px-Tourists_overlooking_Sugarloaf_Mountain_from_Corcovado_-_Rio_de_Janeiro.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Turista feliz em Machu Picchu": {
+    "titulo": "commons:File:Disfrutando de Machupicchu.jpg",
+    "mostra": "Uma turista sorridente, de gorro rosa e mochila vermelha, posando diante das ruínas de Machu Picchu, com terraços de pedra e a montanha Huayna Picchu ao fundo",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Disfrutando_de_Machupicchu.jpg/330px-Disfrutando_de_Machupicchu.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Visitante caminhando pelos portais torii vermelhos do Fushimi Inari, em Kyoto": {
+    "titulo": "commons:File:Japan kimono girls.jpg",
+    "mostra": "Duas mulheres de quimono caminhando por um corredor de portais torii vermelhos, com caminho de pedra e lanterna, típico do Fushimi Inari",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Japan_kimono_girls.jpg/330px-Japan_kimono_girls.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Selfie de um turista com a Torre Eiffel ao fundo, em Paris": {
+    "titulo": "commons:File:Patrik Kunec - Under the Eiffel Tower.jpg",
+    "mostra": "Selfie de um homem de óculos em primeiro plano, com a Torre Eiffel ao fundo atrás de um muro de pedra, sob céu claro",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Patrik_Kunec_-_Under_the_Eiffel_Tower.jpg/330px-Patrik_Kunec_-_Under_the_Eiffel_Tower.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
+  },
+  "Selfie de um turista com as ruínas de Machu Picchu ao fundo": {
+    "titulo": "commons:File:Eugenio Nearns selfie at Machu Picchu, Peru, January 2011.jpg",
+    "mostra": "Selfie de um homem de boné branco e jaqueta vermelha, com as ruínas de Machu Picchu ao fundo: terraços, construções de pedra e montanhas cobertas de névoa.",
+    "imagem": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Eugenio_Nearns_selfie_at_Machu_Picchu%2C_Peru%2C_January_2011.jpg/330px-Eugenio_Nearns_selfie_at_Machu_Picchu%2C_Peru%2C_January_2011.jpg?utm_source=commons.wikimedia.org&utm_campaign=api&utm_content=thumbnail"
   }
 }

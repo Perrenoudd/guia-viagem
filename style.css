@@ -21,7 +21,9 @@ button { cursor: pointer; }
 .topo-acoes { grid-column: 3; grid-row: 1; justify-self: end; display: flex; align-items: center; gap: 22px; }
 .link-faq, .btn-roteiro { padding: 0; border: 0; background: transparent; color: var(--txt); text-decoration: none; white-space: nowrap; font-size: 13px; text-transform: uppercase; letter-spacing: .08em; }
 .link-faq:hover, .btn-roteiro:hover { text-decoration: underline; text-underline-offset: 6px; }
-.btn-roteiro span { display: inline-block; min-width: 22px; background: var(--txt); color: var(--bg); border-radius: 999px; padding: 0 6px; margin-left: 4px; letter-spacing: 0; }
+.btn-roteiro { position: fixed; right: 16px; bottom: 16px; z-index: 1050; padding: 12px 18px; background: var(--txt); color: var(--bg); border: 1px solid var(--bg); box-shadow: 0 4px 16px rgba(0,0,0,.3); }
+.btn-roteiro[hidden] { display: none; }
+.btn-roteiro span { display: inline-block; min-width: 22px; background: var(--bg); color: var(--txt); border-radius: 999px; padding: 0 6px; margin-left: 4px; letter-spacing: 0; }
 
 /* fotos */
 .foto { position: relative; overflow: hidden; background: var(--neutro); }
@@ -30,19 +32,44 @@ button { cursor: pointer; }
 .foto .ph { position: absolute; inset: 0; display: grid; place-items: center; font-size: 34px; opacity: .45; filter: grayscale(1); }
 .foto.pronta .ph { display: none; }
 
+/* primeira dobra */
+.heroi { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 40px; align-items: center; min-height: calc(100vh - var(--topo)); padding: 32px 24px 32px 48px; }
+.heroi h1 { margin: 0; font-size: clamp(28px, 2.8vw, 42px); font-weight: 600; line-height: 1.08; text-wrap: balance; }
+.heroi p { max-width: 560px; margin: 20px 0 28px; font-size: 18px; color: var(--muted); }
+.btn-montar { padding: 16px 36px; border: 0; border-radius: 999px; background: #c2410c; color: #fff; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; box-shadow: 0 6px 20px rgba(194,65,12,.35); }
+.btn-montar:hover { background: #9a3412; }
+.btn-montar:focus-visible { outline: 3px solid var(--txt); outline-offset: 3px; }
+.carrossel { position: relative; height: calc(100vh - var(--topo) - 64px); min-height: 440px; max-height: 720px; overflow: hidden; background: #1a1a1a; color: #fff; }
+.slide { position: absolute; inset: 0; display: flex; flex-direction: column; margin: 0; opacity: 0; visibility: hidden; transition: opacity .8s, visibility .8s; }
+.slide.ativo { opacity: 1; visibility: visible; }
+/* a foto aparece inteira; o que sobra em volta é preenchido com ela mesma, desfocada */
+.slide .foto { flex: 1; min-height: 0; background: #1a1a1a; }
+.slide .foto::before { content: ""; position: absolute; inset: -30px; background: var(--img) center / cover; filter: blur(24px) brightness(.55); }
+.slide .foto img { object-fit: contain; }
+.slide figcaption { padding: 10px 16px 6px; background: #141414; }
+.slide figcaption strong { font-size: 18px; font-weight: 500; }
+.slide ol { display: flex; flex-wrap: wrap; gap: 2px 14px; margin: 4px 0 0; padding: 0; list-style: none; font-size: 13px; opacity: .85; }
+.slide li + li::before { content: "→"; margin-right: 8px; opacity: .6; }
+.exemplo { margin-right: 8px; font-size: 11px; text-transform: uppercase; letter-spacing: .1em; opacity: .75; }
+.credito { color: inherit; font-size: 11px; opacity: .75; }
+.pontos { position: absolute; top: 8px; right: 8px; z-index: 1; display: flex; border-radius: 999px; background: rgba(13,13,13,.6); }
+.pontos button { display: grid; place-items: center; width: 32px; height: 32px; padding: 0; border: 0; background: transparent; }
+.pontos button::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: rgba(255,255,255,.5); box-shadow: 0 0 3px rgba(0,0,0,.6); }
+.pontos button[aria-current]::before { background: #fff; }
+
 /* capa */
-.capa { position: relative; height: 75vh; min-height: 380px; overflow: hidden; background: #1a1a1a; color: #fff; }
+.capa { scroll-margin-top: var(--topo); position: relative; height: 75vh; min-height: 380px; overflow: hidden; background: #1a1a1a; color: #fff; }
 .capa-foto { position: absolute; inset: 0; background: #1a1a1a; }
 .capa-foto.foto { position: absolute; }
 .capa-foto img { object-position: var(--foco, 50% 50%); }
 .capa::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, rgba(0,0,0,.65), rgba(0,0,0,0) 55%); }
 .capa-txt { position: absolute; left: 24px; right: 24px; bottom: 36px; z-index: 1; text-align: center; }
-.capa-txt h1 { margin: 0; font-size: clamp(44px, 9vw, 120px); font-weight: 500; line-height: 1; text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 1px 12px rgba(0,0,0,.4); }
+.capa-txt h2 { margin: 0; font-size: clamp(44px, 9vw, 120px); font-weight: 500; line-height: 1; text-transform: uppercase; letter-spacing: .06em; text-shadow: 0 1px 12px rgba(0,0,0,.4); }
 .capa-txt p { margin: 10px 0 0; font-size: 17px; letter-spacing: .04em; }
 .capa-flag { font-size: 30px; }
 
 /* vitrine de países */
-.paises { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 4px; padding: 4px 0; }
+.paises { scroll-margin-top: var(--topo); display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 4px; padding: 4px 0; }
 .pasta { position: relative; display: flex; align-items: flex-end; justify-content: center; aspect-ratio: 3 / 4; overflow: hidden; padding: 0; border: 0; background: #1a1a1a; color: #fff; }
 .pasta .foto { position: absolute; inset: 0; background: #2a2a2a; }
 .pasta .foto img { object-position: var(--foco, 50% 50%); }
@@ -132,7 +159,7 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 .faq-fontes a { color: var(--acento); }
 .faq-vazio { color: var(--muted); }
 
-.rodape { text-align: center; color: var(--muted); font-size: 12px; padding: 28px 16px; border-top: 1px solid var(--linha); }
+.rodape { text-align: center; color: var(--muted); font-size: 12px; padding: 28px 16px 80px; border-top: 1px solid var(--linha); }
 .rodape a { color: inherit; }
 
 @media (max-width: 860px) {
@@ -143,6 +170,12 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
   .topo-acoes { grid-column: 2; grid-row: 2; gap: 14px; }
   .link-faq, .btn-roteiro { font-size: 12px; letter-spacing: .03em; }
   .capa { height: 60vh; min-height: 320px; }
+  .heroi { grid-template-columns: minmax(0, 1fr); gap: 28px; min-height: 0; padding: 32px 16px; text-align: center; }
+  .heroi h1 { font-size: clamp(24px, 6.6vw, 36px); }
+  .heroi p { margin: 16px auto 24px; font-size: 16px; }
+  .btn-montar { width: 100%; max-width: 360px; }
+  .carrossel { height: 500px; min-height: 0; text-align: left; }
+  .credito { display: inline-flex; align-items: center; min-height: 32px; }
   .paises { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .intro { padding: 48px 20px; }
   .layout { grid-template-columns: minmax(0, 1fr); gap: 0; padding: 0 16px 40px; }
@@ -166,6 +199,6 @@ dialog::backdrop { background: rgba(0,0,0,.6); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .foto img { transition: none; }
+  .foto img, .slide { transition: none; }
   .pasta:hover img, .item:hover .foto img { transform: none; }
 }

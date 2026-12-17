@@ -10,7 +10,7 @@ window.FAQ = [
   {
     grupo: "Usando o site",
     p: "Como eu monto o meu roteiro?",
-    r: "Escolha um país no topo, navegue pelas abas (pontos turísticos, comidas, paisagens etc.) e clique em \"+ Roteiro\" nos lugares que quer visitar. O botão \"Meu roteiro\", no canto superior direito, mostra a lista separada por país. Lá você pode remover itens ou usar \"Copiar texto\" para colar o roteiro onde quiser.",
+    r: "Escolha um país no topo, navegue pelas abas (pontos turísticos, comidas, paisagens etc.) e clique em \"+ Roteiro\" nos lugares que quer visitar. Depois do primeiro item, o botão \"Meu roteiro\" aparece no canto inferior direito e mostra a lista separada por país. Lá você pode remover itens ou usar \"Copiar texto\" para colar o roteiro onde quiser.",
     tags: "roteiro montar planejar lista adicionar copiar viagem"
   },
   {

@@ -6,10 +6,13 @@
    Lugares sem entrada aqui aparecem com um fundo colorido e um ícone.
    ============================================================ */
 window.IMAGENS = {
+  /* Roteiros de exemplo da primeira dobra (pessoas nos lugares) */
+  "Selfie de um turista com a Torre Eiffel ao fundo, em Paris": "commons:File:Patrik Kunec - Under the Eiffel Tower.jpg",
+  "Selfie de um turista com as ruínas de Machu Picchu ao fundo": "commons:File:Eugenio Nearns selfie at Machu Picchu, Peru, January 2011.jpg",
   /* Brasil */
   "Cataratas do Iguaçu": "Cataratas do Iguaçu",
   "Centro Histórico de Ouro Preto": "Ouro Preto",
-  "Cristo Redentor": "Cristo Redentor",
+  "Cristo Redentor": "commons:File:Redentor Over Clouds 1.jpg",
   "Escadaria Selarón": "Escadaria Selarón",
   "Pão de Açúcar": "Morro do Pão de Açúcar",
   "Pelourinho": "Pelourinho",
@@ -176,7 +179,7 @@ window.IMAGENS = {
 
 /* Foto de capa de cada país (título do artigo) */
 window.CAPAS = {
-  brasil: "Cristo Redentor",
+  brasil: "commons:File:Redentor Over Clouds 1.jpg",
   portugal: "Torre de Belém",
   japao: "Monte Fuji",
   italia: "Coliseu",
@@ -187,5 +190,5 @@ window.CAPAS = {
 
 /* Enquadramento da capa (posição horizontal e vertical do recorte) */
 window.CAPAS_FOCO = {
-  brasil: "50% 15%"
+  brasil: "63% 40%"
 };

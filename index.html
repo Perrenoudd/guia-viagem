@@ -15,18 +15,25 @@
     <input id="busca" type="search" placeholder="Buscar neste país…" aria-label="Buscar">
     <div class="topo-acoes">
       <a href="#faq" class="link-faq">❓ <span class="rotulo">Dúvidas</span></a>
-      <button id="btn-roteiro" class="btn-roteiro">🗒️ <span class="rotulo">Meu roteiro</span> <span id="cont-roteiro">0</span></button>
     </div>
   </header>
 
-  <section class="capa" id="capa" aria-label="País selecionado"></section>
+  <section class="heroi" aria-labelledby="heroi-titulo">
+    <div class="heroi-txt">
+      <h1 id="heroi-titulo">Quer viajar e não sabe por onde começar a pesquisar? Monte seu roteiro</h1>
+      <p>Tudo reunido, país por país, inclusive lugares que você nem sabia que existiam.</p>
+      <button type="button" id="btn-montar" class="btn-montar">Montar roteiro</button>
+    </div>
+    <div class="carrossel" id="carrossel" aria-roledescription="carrossel" aria-label="Roteiros de exemplo"></div>
+  </section>
 
   <nav class="paises" id="paises" aria-label="Países"></nav>
 
+  <section class="capa" id="capa" aria-label="País selecionado"></section>
+
   <section class="intro" aria-labelledby="intro-titulo">
     <h2 id="intro-titulo">Bem-Vindo</h2>
-    <p>Tem tempo livre para viajar, mas não quer montar um roteiro do zero? O Guia de Viagem existe para ajudar você a construir o seu sem perder tempo. Em vez de pesquisar em dezenas de páginas, você encontra reunidos, país por país, pontos turísticos, comidas, paisagens, experiências, lojas, hospedagem, rotas e transporte.</p>
-    <p>Escolha um país, explore as categorias e clique em <strong>+ Roteiro</strong> no que despertar sua vontade de conhecer, inclusive naqueles lugares que você nem sabia que existiam. Sua lista fica pronta em <strong>Meu roteiro</strong>, para copiar e levar com você. Antes de embarcar, confirme preços e horários.</p>
+    <p>Escolha um país, explore as categorias e clique em <strong>+ Roteiro</strong> no que despertar sua vontade de conhecer. Sua lista fica pronta no botão <strong>Meu roteiro</strong>, que aparece no canto da tela, para copiar e levar com você. Antes de embarcar, confirme preços e horários.</p>
   </section>
 
   <main class="layout">
@@ -50,6 +57,8 @@
   </section>
 
   <footer class="rodape">Fotos: <a href="https://commons.wikimedia.org" target="_blank" rel="noopener">Wikimedia Commons</a> / Wikipédia, com licenças livres. Mapa © OpenStreetMap.</footer>
+
+  <button id="btn-roteiro" class="btn-roteiro" hidden>🗒️ Meu roteiro <span id="cont-roteiro">0</span></button>
 
   <dialog id="dlg-roteiro">
     <div class="dlg-topo"><h2>Meu roteiro</h2><button id="fechar-roteiro" aria-label="Fechar">✕</button></div>
